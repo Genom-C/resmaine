@@ -1,0 +1,47 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "\u00a76Resmaine \u00a7fPvP [32x]",
+    "description": "\u00a77Minimal blocks \u00a78| \u00a76Custom Sky + Night subpack \u00a78| \u00a7fFull HUD & items \u00a78| \u00a77CC BY-NC-ND 4.0",
+    "uuid": "fcbdac0a-b67b-4fcb-8afb-057ce4aafa9b",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "ec1c8424-00e6-447b-aa69-37eb4efc6faf",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "description": "Resmaine PvP resource pack core"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Genom-C"
+    ]
+  },
+  "subpacks": [
+    {
+      "folder_name": "sunset_default",
+      "name": "\u00a76Sunset Sky \u00a7f(Default)",
+      "memory_tier": 0
+    },
+    {
+      "folder_name": "night_starfield",
+      "name": "\u00a79Night Starfield Sky",
+      "memory_tier": 0
+    }
+  ]
+}

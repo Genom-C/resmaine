@@ -1,0 +1,66 @@
+[
+ {
+  "flipbook_texture": "textures/blocks/lava_flow",
+  "atlas_tile": "lava_flow",
+  "atlas_index": 0,
+  "atlas_tile_variant": 0,
+  "replicate": 1,
+  "blend_frames": false
+ },
+ {
+  "flipbook_texture": "textures/blocks/lava_still",
+  "atlas_tile": "lava_still",
+  "atlas_index": 0,
+  "atlas_tile_variant": 0,
+  "replicate": 1,
+  "blend_frames": false
+ },
+ {
+  "flipbook_texture": "textures/blocks/portal",
+  "atlas_tile": "portal",
+  "atlas_index": 0,
+  "atlas_tile_variant": 0,
+  "replicate": 1,
+  "blend_frames": false
+ },
+ {
+  "flipbook_texture": "textures/blocks/sea_lantern",
+  "atlas_tile": "sea_lantern",
+  "atlas_index": 0,
+  "atlas_tile_variant": 0,
+  "replicate": 1,
+  "blend_frames": false
+ },
+ {
+  "flipbook_texture": "textures/blocks/water_flow",
+  "atlas_tile": "water_flow",
+  "atlas_index": 0,
+  "atlas_tile_variant": 0,
+  "replicate": 1,
+  "blend_frames": false
+ },
+ {
+  "flipbook_texture": "textures/blocks/water_still",
+  "atlas_tile": "water_still",
+  "atlas_index": 0,
+  "atlas_tile_variant": 0,
+  "replicate": 1,
+  "blend_frames": false
+ },
+ {
+  "flipbook_texture": "textures/blocks/fire_0",
+  "atlas_tile": "fire_0",
+  "atlas_index": 0,
+  "atlas_tile_variant": 0,
+  "replicate": 1,
+  "blend_frames": false
+ },
+ {
+  "flipbook_texture": "textures/blocks/fire_1",
+  "atlas_tile": "fire_1",
+  "atlas_index": 0,
+  "atlas_tile_variant": 0,
+  "replicate": 1,
+  "blend_frames": false
+ }
+]
