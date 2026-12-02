@@ -1,8 +1,8 @@
 {
   "format_version": 2,
   "header": {
-    "name": "\u00a76Resmaine \u00a7fPvP [32x]",
-    "description": "\u00a77Minimal blocks \u00a78| \u00a76Custom Sky + Night subpack \u00a78| \u00a7fFull HUD & items \u00a78| \u00a77CC BY-NC-ND 4.0",
+    "name": "§6Resmaine §fPvP [32x]",
+    "description": "§7Minimal blocks §8| §6Custom Sky + Night subpack §8| §fFull HUD & items §8| §7CC BY-NC-ND 4.0 §8| §7github.com/Genom-C/resmaine",
     "uuid": "fcbdac0a-b67b-4fcb-8afb-057ce4aafa9b",
     "version": [
       1,
@@ -35,12 +35,12 @@
   "subpacks": [
     {
       "folder_name": "sunset_default",
-      "name": "\u00a76Sunset Sky \u00a7f(Default)",
+      "name": "§6Sunset Sky §f(Default)",
       "memory_tier": 0
     },
     {
       "folder_name": "night_starfield",
-      "name": "\u00a79Night Starfield Sky",
+      "name": "§9Night Starfield Sky",
       "memory_tier": 0
     }
   ]
